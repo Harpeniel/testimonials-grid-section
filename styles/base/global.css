@@ -1,0 +1,11 @@
+body {
+    font-size: 1.56rem;
+    color: var(--white);
+    font-weight: 500;
+    font-family: 'Barlow Semi Condensed';
+    @media (min-width: 900px) {
+        display: grid;
+        place-items: center;
+        font-size: 1rem;
+    }
+}

@@ -1,0 +1,13 @@
+.testimonials-section {
+    @media (min-width: 900px) {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 1.5em;
+        grid-template-areas: 
+            't1 t1 t2 t5'
+            't3 t4 t4 t5'
+            ;
+        max-width: 95%;
+        
+    }
+}

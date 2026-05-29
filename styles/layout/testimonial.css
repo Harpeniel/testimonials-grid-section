@@ -1,0 +1,41 @@
+.testimonial:first-child {
+    margin-top: 1.3em;
+    background-color: var(--purple500);
+    @media (min-width: 900px) {
+        margin-top: 0;
+        grid-area: t1;
+    }
+}
+.testimonial:nth-child(2) {
+    background-color: var(--grey500);
+     @media (min-width: 900px) {
+        grid-area: t2;
+    }
+}
+.testimonial:nth-child(3) {
+    color: var(--grey500);
+    background-color: var(--white);
+     @media (min-width: 900px) {
+        grid-area: t3;
+    }
+}
+.testimonial:nth-child(4) {
+    background-color: var(--darkblue);
+     @media (min-width: 900px) {
+        grid-area: t4;
+    }
+}
+.testimonial:last-child {
+    color: var(--grey500);
+    background-color: var(--white);
+     @media (min-width: 900px) {
+        grid-area: t5;
+    }
+}
+
+.testimonial:first-child .testimonial__profil__photo {
+    border: solid 0.2em var(--purple300);
+}
+.testimonial:nth-child(4) .testimonial__profil__photo {
+    border: solid 0.2em var(--purple300);
+}

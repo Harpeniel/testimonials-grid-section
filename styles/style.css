@@ -1,0 +1,7 @@
+@layer abstracts, base, components, layout, utilities;
+
+@import './abstracts/index.css' layer(abstracts);
+@import './base/index.css' layer(base);
+@import './components/index.css' layer(components);
+@import './layout/index.css' layer(layout);
+@import './utilities/index.css' layer(utilities);
